@@ -1,0 +1,2 @@
+cohort_pairs,valid_time_rows,dropped_invalid_time_rows,overall_repeat_proxy_rate,did_csat,did_resp_min,did_repeat_rate,post_csat_treated,guardrail_csat_floor,guardrail_resp_band,guardrail_repeat,decision
+10,79902,6005,0.0,0.5404,2.574,0.0,3.622,False,True,True,STOP
