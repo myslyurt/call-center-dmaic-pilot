@@ -157,7 +157,7 @@ call-center-dmaic-pilot/
 ```
 
 ```bash
-git clone <repo-adresiniz>
+git clone <https://github.com/myslyurt/call-center-dmaic-pilot/tree/main>
 cd call-center-dmaic-pilot
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
