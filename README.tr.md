@@ -4,10 +4,10 @@
 
 # 📞 Çağrı Merkezi Operasyon, Kalite (QA) ve Temsilci Performans Optimizasyonu (DMAIC)
 
-[[https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white]](https://www.python.org/)
-[[https://img.shields.io/badge/Çerçeve-DMAIC-2f855a]]()
-[[https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E]]()
-[[https://img.shields.io/badge/Notebook-0%20Hata%20%7C%2015%20Görsel-2b6cb0]]()
+[https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white]
+[https://img.shields.io/badge/%C3%87er%C3%A7eve-DMAIC-2f855a]
+[https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E]
+[https://img.shields.io/badge/Notebook-0%20Hata%20%7C%2015%20G%C3%B6rsel-2b6cb0]
 
 Bir **Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA) Lideri** bakış açısıyla hazırlanmış uçtan uca **DMAIC** (Define, Measure, Analyze, Improve, Control) veri bilimi ve operasyonel analitik portfolyo çalışmasıdır. Her adım **`Soru → Grafiksel Kanıt → Doğrulanmış Cevap → Operasyonel Aksiyon`** akışıyla kurgulandığı için hem teknik ekipler hem de teknik olmayan karar vericiler (İK, Operasyon Yöneticileri, QA Liderleri) hikayeyi zahmetsizce okuyabilir.
 

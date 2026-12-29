@@ -4,10 +4,10 @@
 
 # 📞 Call Center Operations, QA & Agent Performance Optimization (DMAIC)
 
-[[https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white]](https://www.python.org/)
-[[https://img.shields.io/badge/Framework-DMAIC-2f855a]]()
-[[https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E]]()
-[[https://img.shields.io/badge/Notebook-0%20Errors%20%7C%2015%20Visuals-2b6cb0]]()
+[https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white]
+[https://img.shields.io/badge/Framework-DMAIC-2f855a]
+[https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E]
+[https://img.shields.io/badge/Notebook-0%20Errors%20%7C%2015%20Visuals-2b6cb0]
 
 An end-to-end **DMAIC** (Define, Measure, Analyze, Improve, Control) analytics and machine learning portfolio project built from the perspective of a **Contact Center Supervisor & Quality Assurance (QA) Lead**. Every step follows a **Question → Visual Proof → Verified Answer → Operational Action** flow so both technical teams and non-technical stakeholders (HR, Operations Managers, QA Leads) can read the full story effortlessly.
 
