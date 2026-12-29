@@ -1,0 +1,253 @@
+Call Id,Agent,Date,Time,Topic,Answered (Y/N),Resolved,Speed of answer in seconds,AvgTalkDuration,Satisfaction rating,Talk_Duration_Sec,Answered_Flag,Resolved_Flag,SLA_60s_Flag,Is_Low_CSAT,Week_Start,Top2_CSAT,Hour,Is_Weekend,Day_of_Week,Shift,Total_Journey_Sec,Wait_to_Talk_Ratio,Short_Call_Flag,Long_Call_Flag,Wait_Bucket,Call_Length_Group,Cluster,Persona,Talk_Bucket_60s,Wait_GT_Talk,Premature_Closure_Flag,Long_Unresolved_Flag
+ID0953,Joe,2021-01-17,15:21:36,Contract related,Y,Y,18.0,00:00:46,1.0,46.0,1,1,1.0,1.0,2021-01-11,0,15,1,Sunday,Afternoon (15+),64.0,0.39,1,0,Fast (≤30s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,0,1,0
+ID1329,Greg,2021-01-24,16:01:55,Admin Support,Y,Y,68.0,00:00:43,1.0,43.0,1,1,0.0,1.0,2021-01-18,0,16,1,Sunday,Afternoon (15+),111.0,1.58,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID1571,Diane,2021-01-28,17:52:48,Payment related,Y,Y,61.0,00:00:43,1.0,43.0,1,1,0.0,1.0,2021-01-25,0,17,0,Thursday,Afternoon (15+),104.0,1.42,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2002,Stewart,2021-02-04,14:47:02,Streaming,Y,Y,82.0,00:00:44,1.0,44.0,1,1,0.0,1.0,2021-02-01,0,14,0,Thursday,Midday (12-14),126.0,1.86,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2466,Greg,2021-02-12,12:50:24,Payment related,Y,Y,57.0,00:00:46,1.0,46.0,1,1,1.0,1.0,2021-02-08,0,12,0,Friday,Midday (12-14),103.0,1.24,1,0,Moderate (31-60s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2577,Becky,2021-02-14,16:37:55,Streaming,Y,Y,70.0,00:00:39,1.0,39.0,1,1,0.0,1.0,2021-02-08,0,16,1,Sunday,Afternoon (15+),109.0,1.79,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2661,Stewart,2021-02-16,10:30:43,Admin Support,Y,Y,53.0,00:00:31,1.0,31.0,1,1,1.0,1.0,2021-02-15,0,10,0,Tuesday,Morning (<12),84.0,1.71,1,0,Moderate (31-60s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2850,Jim,2021-02-19,13:45:07,Technical Support,Y,Y,109.0,00:00:44,1.0,44.0,1,1,0.0,1.0,2021-02-15,0,13,0,Friday,Midday (12-14),153.0,2.48,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2882,Dan,2021-02-20,10:10:34,Contract related,Y,Y,20.0,00:00:49,1.0,49.0,1,1,1.0,1.0,2021-02-15,0,10,1,Saturday,Morning (<12),69.0,0.41,1,0,Fast (≤30s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,0,1,0
+ID2913,Dan,2021-02-20,14:13:55,Admin Support,Y,Y,33.0,00:00:40,1.0,40.0,1,1,1.0,1.0,2021-02-15,0,14,1,Saturday,Midday (12-14),73.0,0.82,1,0,Moderate (31-60s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,0,1,0
+ID3559,Becky,2021-03-03,16:17:46,Technical Support,Y,Y,100.0,00:00:33,1.0,33.0,1,1,0.0,1.0,2021-03-01,0,16,0,Wednesday,Afternoon (15+),133.0,3.03,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID3631,Martha,2021-03-04,17:22:34,Contract related,Y,Y,96.0,00:00:44,1.0,44.0,1,1,0.0,1.0,2021-03-01,0,17,0,Thursday,Afternoon (15+),140.0,2.18,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4112,Becky,2021-03-13,16:17:46,Streaming,Y,Y,22.0,00:00:43,1.0,43.0,1,1,1.0,1.0,2021-03-08,0,16,1,Saturday,Afternoon (15+),65.0,0.51,1,0,Fast (≤30s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,0,1,0
+ID4523,Martha,2021-03-21,15:15:50,Contract related,Y,Y,28.0,00:00:49,1.0,49.0,1,1,1.0,1.0,2021-03-15,0,15,1,Sunday,Afternoon (15+),77.0,0.57,1,0,Fast (≤30s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,0,1,0
+ID4557,Martha,2021-03-22,12:46:05,Technical Support,Y,Y,37.0,00:00:32,1.0,32.0,1,1,1.0,1.0,2021-03-22,0,12,0,Monday,Midday (12-14),69.0,1.16,1,0,Moderate (31-60s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4597,Dan,2021-03-23,11:22:34,Technical Support,Y,Y,53.0,00:00:35,1.0,35.0,1,1,1.0,1.0,2021-03-22,0,11,0,Tuesday,Morning (<12),88.0,1.51,1,0,Moderate (31-60s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4677,Martha,2021-03-24,15:17:17,Admin Support,Y,Y,123.0,00:00:47,1.0,47.0,1,1,0.0,1.0,2021-03-22,0,15,0,Wednesday,Afternoon (15+),170.0,2.62,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID0004,Greg,2021-01-01,09:47:31,Contract related,Y,Y,53.0,00:00:37,2.0,37.0,1,1,1.0,1.0,2020-12-28,0,9,0,Friday,Morning (<12),90.0,1.43,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,1,1,0
+ID0223,Martha,2021-01-04,16:49:26,Contract related,Y,Y,71.0,00:00:48,2.0,48.0,1,1,0.0,1.0,2021-01-04,0,16,0,Monday,Afternoon (15+),119.0,1.48,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID1759,Jim,2021-01-31,15:56:10,Admin Support,Y,Y,50.0,00:00:31,2.0,31.0,1,1,1.0,1.0,2021-01-25,0,15,1,Sunday,Afternoon (15+),81.0,1.61,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,1,1,0
+ID2292,Greg,2021-02-09,16:22:05,Streaming,Y,Y,38.0,00:00:43,2.0,43.0,1,1,1.0,1.0,2021-02-08,0,16,0,Tuesday,Afternoon (15+),81.0,0.88,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,0,1,0
+ID2722,Martha,2021-02-17,10:03:22,Payment related,Y,Y,89.0,00:00:33,2.0,33.0,1,1,0.0,1.0,2021-02-15,0,10,0,Wednesday,Morning (<12),122.0,2.7,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2839,Becky,2021-02-19,11:42:43,Payment related,Y,Y,113.0,00:00:41,2.0,41.0,1,1,0.0,1.0,2021-02-15,0,11,0,Friday,Morning (<12),154.0,2.76,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID2857,Stewart,2021-02-19,14:52:48,Admin Support,Y,Y,109.0,00:00:39,2.0,39.0,1,1,0.0,1.0,2021-02-15,0,14,0,Friday,Midday (12-14),148.0,2.79,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID3312,Becky,2021-02-27,15:25:55,Streaming,Y,Y,48.0,00:00:44,2.0,44.0,1,1,1.0,1.0,2021-02-22,0,15,1,Saturday,Afternoon (15+),92.0,1.09,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,1,1,0
+ID3542,Joe,2021-03-03,15:25:55,Contract related,Y,Y,70.0,00:00:46,2.0,46.0,1,1,0.0,1.0,2021-03-01,0,15,0,Wednesday,Afternoon (15+),116.0,1.52,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID3621,Greg,2021-03-04,16:17:46,Streaming,Y,Y,54.0,00:00:47,2.0,47.0,1,1,1.0,1.0,2021-03-01,0,16,0,Thursday,Afternoon (15+),101.0,1.15,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,1,1,0
+ID3640,Diane,2021-03-05,10:46:34,Streaming,Y,Y,118.0,00:00:41,2.0,41.0,1,1,0.0,1.0,2021-03-01,0,10,0,Friday,Morning (<12),159.0,2.88,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4129,Diane,2021-03-14,10:09:07,Contract related,Y,Y,77.0,00:00:48,2.0,48.0,1,1,0.0,1.0,2021-03-08,0,10,1,Sunday,Morning (<12),125.0,1.6,1,0,Slow (61-90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4350,Becky,2021-03-18,13:49:26,Streaming,Y,Y,104.0,00:00:46,2.0,46.0,1,1,0.0,1.0,2021-03-15,0,13,0,Thursday,Midday (12-14),150.0,2.26,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4353,Diane,2021-03-18,14:25:26,Admin Support,Y,Y,47.0,00:00:36,2.0,36.0,1,1,1.0,1.0,2021-03-15,0,14,0,Thursday,Midday (12-14),83.0,1.31,1,0,Moderate (31-60s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,1,1,0
+ID4659,Greg,2021-03-24,11:11:02,Technical Support,Y,Y,119.0,00:00:35,2.0,35.0,1,1,0.0,1.0,2021-03-22,0,11,0,Wednesday,Morning (<12),154.0,3.4,1,0,Critical (>90s),Short (≤P05),0,"Priority QA Audit
+(Low CSAT)",≤60s,1,1,0
+ID4868,Greg,2021-03-28,13:06:14,Streaming,Y,Y,12.0,00:00:35,2.0,35.0,1,1,1.0,1.0,2021-03-22,0,13,1,Sunday,Midday (12-14),47.0,0.34,1,0,Fast (≤30s),Short (≤P05),3,"Quick & Smooth
+(Fast Track)",≤60s,0,1,0
+ID0102,Martha,2021-01-02,13:45:07,Technical Support,Y,N,79.0,00:05:31,1.0,331.0,1,0,0.0,1.0,2020-12-28,0,13,1,Saturday,Midday (12-14),410.0,0.24,0,0,Slow (61-90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID0160,Becky,2021-01-03,13:27:50,Streaming,Y,N,86.0,00:05:37,1.0,337.0,1,0,0.0,1.0,2020-12-28,0,13,1,Sunday,Midday (12-14),423.0,0.26,0,0,Slow (61-90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID1052,Jim,2021-01-19,11:44:10,Contract related,Y,N,79.0,00:06:49,1.0,409.0,1,0,0.0,1.0,2021-01-18,0,11,0,Tuesday,Morning (<12),488.0,0.19,0,1,Slow (61-90s),Long (≥P95),0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID2219,Martha,2021-02-08,13:23:31,Streaming,Y,N,111.0,00:05:19,1.0,319.0,1,0,0.0,1.0,2021-02-08,0,13,0,Monday,Midday (12-14),430.0,0.35,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID2593,Greg,2021-02-14,17:42:43,Contract related,Y,N,99.0,00:06:54,1.0,414.0,1,0,0.0,1.0,2021-02-08,0,17,1,Sunday,Afternoon (15+),513.0,0.24,0,1,Critical (>90s),Long (≥P95),0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID2740,Jim,2021-02-17,12:11:31,Streaming,Y,N,104.0,00:06:25,1.0,385.0,1,0,0.0,1.0,2021-02-15,0,12,0,Wednesday,Midday (12-14),489.0,0.27,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID2915,Greg,2021-02-20,14:28:19,Admin Support,Y,N,15.0,00:05:32,1.0,332.0,1,0,1.0,1.0,2021-02-15,0,14,1,Saturday,Midday (12-14),347.0,0.05,0,0,Fast (≤30s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID3893,Becky,2021-03-09,15:44:38,Contract related,Y,N,79.0,00:06:02,1.0,362.0,1,0,0.0,1.0,2021-03-08,0,15,0,Tuesday,Afternoon (15+),441.0,0.22,0,0,Slow (61-90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID4940,Joe,2021-03-29,15:43:12,Technical Support,Y,N,27.0,00:06:48,1.0,408.0,1,0,1.0,1.0,2021-03-29,0,15,0,Monday,Afternoon (15+),435.0,0.07,0,1,Fast (≤30s),Long (≥P95),0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID0175,Stewart,2021-01-03,17:31:12,Payment related,Y,N,57.0,00:06:01,2.0,361.0,1,0,1.0,1.0,2020-12-28,0,17,1,Sunday,Afternoon (15+),418.0,0.16,0,0,Moderate (31-60s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID1235,Becky,2021-01-23,09:51:50,Payment related,Y,N,112.0,00:06:18,2.0,378.0,1,0,0.0,1.0,2021-01-18,0,9,1,Saturday,Morning (<12),490.0,0.3,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID1927,Martha,2021-02-03,13:43:41,Contract related,Y,N,102.0,00:06:00,2.0,360.0,1,0,0.0,1.0,2021-02-01,0,13,0,Wednesday,Midday (12-14),462.0,0.28,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID2298,Jim,2021-02-09,17:03:50,Streaming,Y,N,36.0,00:06:51,2.0,411.0,1,0,1.0,1.0,2021-02-08,0,17,0,Tuesday,Afternoon (15+),447.0,0.09,0,1,Moderate (31-60s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2332,Dan,2021-02-10,12:59:02,Payment related,Y,N,46.0,00:06:08,2.0,368.0,1,0,1.0,1.0,2021-02-08,0,12,0,Wednesday,Midday (12-14),414.0,0.12,0,0,Moderate (31-60s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID2334,Dan,2021-02-10,13:04:48,Contract related,Y,N,53.0,00:05:47,2.0,347.0,1,0,1.0,1.0,2021-02-08,0,13,0,Wednesday,Midday (12-14),400.0,0.15,0,0,Moderate (31-60s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID2781,Becky,2021-02-18,10:00:29,Contract related,Y,N,64.0,00:06:09,2.0,369.0,1,0,0.0,1.0,2021-02-15,0,10,0,Thursday,Morning (<12),433.0,0.17,0,0,Slow (61-90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID3226,Jim,2021-02-26,10:45:07,Streaming,Y,N,98.0,00:05:29,2.0,329.0,1,0,0.0,1.0,2021-02-22,0,10,0,Friday,Morning (<12),427.0,0.3,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID3355,Becky,2021-02-28,12:40:19,Streaming,Y,N,54.0,00:05:30,2.0,330.0,1,0,1.0,1.0,2021-02-22,0,12,1,Sunday,Midday (12-14),384.0,0.16,0,0,Moderate (31-60s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID3362,Joe,2021-02-28,13:14:53,Technical Support,Y,N,115.0,00:06:30,2.0,390.0,1,0,0.0,1.0,2021-02-22,0,13,1,Sunday,Midday (12-14),505.0,0.29,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID3479,Joe,2021-03-02,13:23:31,Payment related,Y,N,19.0,00:06:25,2.0,385.0,1,0,1.0,1.0,2021-03-01,0,13,0,Tuesday,Midday (12-14),404.0,0.05,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4206,Dan,2021-03-15,16:04:48,Contract related,Y,N,40.0,00:05:57,2.0,357.0,1,0,1.0,1.0,2021-03-15,0,16,0,Monday,Afternoon (15+),397.0,0.11,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID4312,Jim,2021-03-17,16:22:05,Payment related,Y,N,98.0,00:05:59,2.0,359.0,1,0,0.0,1.0,2021-03-15,0,16,0,Wednesday,Afternoon (15+),457.0,0.27,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",301-360s,0,0,1
+ID4576,Dan,2021-03-22,15:41:46,Contract related,Y,N,109.0,00:06:06,2.0,366.0,1,0,0.0,1.0,2021-03-22,0,15,0,Monday,Afternoon (15+),475.0,0.3,0,0,Critical (>90s),Normal,0,"Priority QA Audit
+(Low CSAT)",>360s,0,0,1
+ID0136,Greg,2021-01-03,11:03:50,Technical Support,Y,N,105.0,00:05:59,3.0,359.0,1,0,0.0,0.0,2020-12-28,0,11,1,Sunday,Morning (<12),464.0,0.29,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID0306,Dan,2021-01-06,12:05:46,Admin Support,Y,N,82.0,00:05:40,3.0,340.0,1,0,0.0,0.0,2021-01-04,0,12,0,Wednesday,Midday (12-14),422.0,0.24,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID0460,Martha,2021-01-09,10:58:05,Contract related,Y,N,46.0,00:05:23,3.0,323.0,1,0,1.0,0.0,2021-01-04,0,10,1,Saturday,Morning (<12),369.0,0.14,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID0461,Stewart,2021-01-09,11:05:17,Admin Support,Y,N,24.0,00:06:15,3.0,375.0,1,0,1.0,0.0,2021-01-04,0,11,1,Saturday,Morning (<12),399.0,0.06,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID0880,Stewart,2021-01-16,12:56:10,Admin Support,Y,N,24.0,00:05:48,3.0,348.0,1,0,1.0,0.0,2021-01-11,0,12,1,Saturday,Midday (12-14),372.0,0.07,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID0895,Dan,2021-01-16,14:49:55,Streaming,Y,N,76.0,00:06:40,3.0,400.0,1,0,0.0,0.0,2021-01-11,0,14,1,Saturday,Midday (12-14),476.0,0.19,0,1,Slow (61-90s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1115,Greg,2021-01-20,13:26:24,Technical Support,Y,N,25.0,00:06:32,3.0,392.0,1,0,1.0,0.0,2021-01-18,0,13,0,Wednesday,Midday (12-14),417.0,0.06,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1606,Dan,2021-01-29,13:12:00,Admin Support,Y,N,75.0,00:05:30,3.0,330.0,1,0,0.0,0.0,2021-01-25,0,13,0,Friday,Midday (12-14),405.0,0.23,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID2154,Martha,2021-02-07,09:30:14,Streaming,Y,N,12.0,00:06:03,3.0,363.0,1,0,1.0,0.0,2021-02-01,0,9,1,Sunday,Morning (<12),375.0,0.03,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2184,Greg,2021-02-07,14:09:36,Streaming,Y,N,16.0,00:05:47,3.0,347.0,1,0,1.0,0.0,2021-02-01,0,14,1,Sunday,Midday (12-14),363.0,0.05,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID2279,Becky,2021-02-09,14:29:46,Payment related,Y,N,47.0,00:06:42,3.0,402.0,1,0,1.0,0.0,2021-02-08,0,14,0,Tuesday,Midday (12-14),449.0,0.12,0,1,Moderate (31-60s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2744,Greg,2021-02-17,13:03:22,Streaming,Y,N,21.0,00:06:31,3.0,391.0,1,0,1.0,0.0,2021-02-15,0,13,0,Wednesday,Midday (12-14),412.0,0.05,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2792,Dan,2021-02-18,10:56:38,Admin Support,Y,N,32.0,00:05:36,3.0,336.0,1,0,1.0,0.0,2021-02-15,0,10,0,Thursday,Morning (<12),368.0,0.1,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3022,Diane,2021-02-22,14:32:38,Streaming,Y,N,100.0,00:06:45,3.0,405.0,1,0,0.0,0.0,2021-02-22,0,14,0,Monday,Midday (12-14),505.0,0.25,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID3413,Dan,2021-03-01,13:14:53,Contract related,Y,N,116.0,00:06:32,3.0,392.0,1,0,0.0,0.0,2021-03-01,0,13,0,Monday,Midday (12-14),508.0,0.3,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID3468,Becky,2021-03-02,11:08:10,Payment related,Y,N,106.0,00:06:48,3.0,408.0,1,0,0.0,0.0,2021-03-01,0,11,0,Tuesday,Morning (<12),514.0,0.26,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID3821,Dan,2021-03-08,13:10:34,Technical Support,Y,N,62.0,00:05:22,3.0,322.0,1,0,0.0,0.0,2021-03-08,0,13,0,Monday,Midday (12-14),384.0,0.19,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3866,Becky,2021-03-09,10:29:17,Contract related,Y,N,41.0,00:05:24,3.0,324.0,1,0,1.0,0.0,2021-03-08,0,10,0,Tuesday,Morning (<12),365.0,0.13,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID4273,Becky,2021-03-16,16:13:26,Contract related,Y,N,26.0,00:06:19,3.0,379.0,1,0,1.0,0.0,2021-03-15,0,16,0,Tuesday,Afternoon (15+),405.0,0.07,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4605,Martha,2021-03-23,13:03:22,Streaming,Y,N,51.0,00:05:31,3.0,331.0,1,0,1.0,0.0,2021-03-22,0,13,0,Tuesday,Midday (12-14),382.0,0.15,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID4833,Stewart,2021-03-27,15:51:50,Admin Support,Y,N,108.0,00:06:54,3.0,414.0,1,0,0.0,0.0,2021-03-22,0,15,1,Saturday,Afternoon (15+),522.0,0.26,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID4909,Jim,2021-03-29,12:00:00,Contract related,Y,N,121.0,00:05:34,3.0,334.0,1,0,0.0,0.0,2021-03-29,0,12,0,Monday,Midday (12-14),455.0,0.36,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID0153,Martha,2021-01-03,12:54:43,Payment related,Y,N,52.0,00:06:59,4.0,419.0,1,0,1.0,0.0,2020-12-28,1,12,1,Sunday,Midday (12-14),471.0,0.12,0,1,Moderate (31-60s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID0171,Martha,2021-01-03,15:34:34,Streaming,Y,N,25.0,00:05:32,4.0,332.0,1,0,1.0,0.0,2020-12-28,1,15,1,Sunday,Afternoon (15+),357.0,0.08,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID0426,Diane,2021-01-08,12:48:58,Contract related,Y,N,87.0,00:06:18,4.0,378.0,1,0,0.0,0.0,2021-01-04,1,12,0,Friday,Midday (12-14),465.0,0.23,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID0819,Greg,2021-01-15,09:40:19,Admin Support,Y,N,20.0,00:05:37,4.0,337.0,1,0,1.0,0.0,2021-01-11,1,9,0,Friday,Morning (<12),357.0,0.06,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID1006,Dan,2021-01-18,13:10:34,Contract related,Y,N,65.0,00:06:04,4.0,364.0,1,0,0.0,0.0,2021-01-18,1,13,0,Monday,Midday (12-14),429.0,0.18,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1670,Dan,2021-01-30,13:39:22,Technical Support,Y,N,45.0,00:06:50,4.0,410.0,1,0,1.0,0.0,2021-01-25,1,13,1,Saturday,Midday (12-14),455.0,0.11,0,1,Moderate (31-60s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1778,Becky,2021-02-01,09:25:55,Payment related,Y,N,125.0,00:06:46,4.0,406.0,1,0,0.0,0.0,2021-02-01,1,9,0,Monday,Morning (<12),531.0,0.31,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID2141,Greg,2021-02-06,17:02:24,Technical Support,Y,N,57.0,00:06:12,4.0,372.0,1,0,1.0,0.0,2021-02-01,1,17,1,Saturday,Afternoon (15+),429.0,0.15,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2311,Jim,2021-02-10,11:03:50,Admin Support,Y,N,46.0,00:05:54,4.0,354.0,1,0,1.0,0.0,2021-02-08,1,11,0,Wednesday,Morning (<12),400.0,0.13,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID2530,Stewart,2021-02-13,16:16:19,Payment related,Y,N,124.0,00:05:41,4.0,341.0,1,0,0.0,0.0,2021-02-08,1,16,1,Saturday,Afternoon (15+),465.0,0.36,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID2758,Greg,2021-02-17,15:10:05,Contract related,Y,N,50.0,00:06:42,4.0,402.0,1,0,1.0,0.0,2021-02-15,1,15,0,Wednesday,Afternoon (15+),452.0,0.12,0,1,Moderate (31-60s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2867,Stewart,2021-02-19,16:26:24,Streaming,Y,N,104.0,00:06:29,4.0,389.0,1,0,0.0,0.0,2021-02-15,1,16,0,Friday,Afternoon (15+),493.0,0.27,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID2901,Dan,2021-02-20,12:10:05,Contract related,Y,N,115.0,00:05:35,4.0,335.0,1,0,0.0,0.0,2021-02-15,1,12,1,Saturday,Midday (12-14),450.0,0.34,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID2935,Stewart,2021-02-20,16:32:10,Payment related,Y,N,27.0,00:06:24,4.0,384.0,1,0,1.0,0.0,2021-02-15,1,16,1,Saturday,Afternoon (15+),411.0,0.07,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID3065,Jim,2021-02-23,12:59:02,Admin Support,Y,N,39.0,00:06:33,4.0,393.0,1,0,1.0,0.0,2021-02-22,1,12,0,Tuesday,Midday (12-14),432.0,0.1,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID3090,Joe,2021-02-23,15:47:31,Technical Support,Y,N,40.0,00:05:52,4.0,352.0,1,0,1.0,0.0,2021-02-22,1,15,0,Tuesday,Afternoon (15+),392.0,0.11,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3147,Stewart,2021-02-24,17:42:43,Admin Support,Y,N,12.0,00:05:43,4.0,343.0,1,0,1.0,0.0,2021-02-22,1,17,0,Wednesday,Afternoon (15+),355.0,0.03,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3347,Becky,2021-02-28,11:26:53,Contract related,Y,N,116.0,00:06:01,4.0,361.0,1,0,0.0,0.0,2021-02-22,1,11,1,Sunday,Morning (<12),477.0,0.32,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID3874,Becky,2021-03-09,11:22:34,Streaming,Y,N,41.0,00:06:21,4.0,381.0,1,0,1.0,0.0,2021-03-08,1,11,0,Tuesday,Morning (<12),422.0,0.11,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4277,Dan,2021-03-16,17:09:36,Payment related,Y,N,105.0,00:05:32,4.0,332.0,1,0,0.0,0.0,2021-03-15,1,17,0,Tuesday,Afternoon (15+),437.0,0.32,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID4328,Stewart,2021-03-17,17:48:29,Technical Support,Y,N,120.0,00:05:34,4.0,334.0,1,0,0.0,0.0,2021-03-15,1,17,0,Wednesday,Afternoon (15+),454.0,0.36,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID4524,Diane,2021-03-21,15:15:50,Payment related,Y,N,86.0,00:06:14,4.0,374.0,1,0,0.0,0.0,2021-03-15,1,15,1,Sunday,Afternoon (15+),460.0,0.23,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4655,Becky,2021-03-24,10:52:19,Streaming,Y,N,72.0,00:05:39,4.0,339.0,1,0,0.0,0.0,2021-03-22,1,10,0,Wednesday,Morning (<12),411.0,0.21,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID4704,Jim,2021-03-25,10:48:00,Contract related,Y,N,73.0,00:06:50,4.0,410.0,1,0,0.0,0.0,2021-03-22,1,10,0,Thursday,Morning (<12),483.0,0.18,0,1,Slow (61-90s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4721,Greg,2021-03-25,15:18:43,Technical Support,Y,N,61.0,00:05:53,4.0,353.0,1,0,0.0,0.0,2021-03-22,1,15,0,Thursday,Afternoon (15+),414.0,0.17,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID4837,Stewart,2021-03-27,16:16:19,Technical Support,Y,N,67.0,00:06:51,4.0,411.0,1,0,0.0,0.0,2021-03-22,1,16,1,Saturday,Afternoon (15+),478.0,0.16,0,1,Slow (61-90s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4838,Diane,2021-03-27,16:16:19,Streaming,Y,N,22.0,00:06:08,4.0,368.0,1,0,1.0,0.0,2021-03-22,1,16,1,Saturday,Afternoon (15+),390.0,0.06,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID0273,Martha,2021-01-05,16:16:19,Admin Support,Y,N,94.0,00:05:29,5.0,329.0,1,0,0.0,0.0,2021-01-04,1,16,0,Tuesday,Afternoon (15+),423.0,0.29,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID0307,Becky,2021-01-06,12:07:12,Streaming,Y,N,102.0,00:05:53,5.0,353.0,1,0,0.0,0.0,2021-01-04,1,12,0,Wednesday,Midday (12-14),455.0,0.29,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID0578,Greg,2021-01-10,17:48:29,Technical Support,Y,N,124.0,00:06:46,5.0,406.0,1,0,0.0,0.0,2021-01-04,1,17,1,Sunday,Afternoon (15+),530.0,0.31,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID0671,Diane,2021-01-12,10:39:22,Payment related,Y,N,41.0,00:05:47,5.0,347.0,1,0,1.0,0.0,2021-01-11,1,10,0,Tuesday,Morning (<12),388.0,0.12,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID0786,Martha,2021-01-14,12:43:12,Contract related,Y,N,49.0,00:06:21,5.0,381.0,1,0,1.0,0.0,2021-01-11,1,12,0,Thursday,Midday (12-14),430.0,0.13,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID0970,Greg,2021-01-18,09:24:29,Contract related,Y,N,27.0,00:06:14,5.0,374.0,1,0,1.0,0.0,2021-01-18,1,9,0,Monday,Morning (<12),401.0,0.07,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1650,Stewart,2021-01-30,11:26:53,Contract related,Y,N,94.0,00:06:56,5.0,416.0,1,0,0.0,0.0,2021-01-25,1,11,1,Saturday,Morning (<12),510.0,0.23,0,1,Critical (>90s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID1664,Becky,2021-01-30,12:48:58,Payment related,Y,N,98.0,00:06:11,5.0,371.0,1,0,0.0,0.0,2021-01-25,1,12,1,Saturday,Midday (12-14),469.0,0.26,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID1713,Dan,2021-01-31,09:00:00,Payment related,Y,N,100.0,00:06:22,5.0,382.0,1,0,0.0,0.0,2021-01-25,1,9,1,Sunday,Morning (<12),482.0,0.26,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID1810,Dan,2021-02-01,13:46:34,Contract related,Y,N,87.0,00:06:47,5.0,407.0,1,0,0.0,0.0,2021-02-01,1,13,0,Monday,Midday (12-14),494.0,0.21,0,1,Slow (61-90s),Long (≥P95),1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID2258,Dan,2021-02-09,11:32:38,Payment related,Y,N,100.0,00:06:45,5.0,405.0,1,0,0.0,0.0,2021-02-08,1,11,0,Tuesday,Morning (<12),505.0,0.25,0,1,Critical (>90s),Long (≥P95),2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID2777,Dan,2021-02-18,09:23:02,Technical Support,Y,N,61.0,00:05:54,5.0,354.0,1,0,0.0,0.0,2021-02-15,1,9,0,Thursday,Morning (<12),415.0,0.17,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3548,Dan,2021-03-03,15:33:07,Admin Support,Y,N,18.0,00:06:13,5.0,373.0,1,0,1.0,0.0,2021-03-01,1,15,0,Wednesday,Afternoon (15+),391.0,0.05,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID3630,Jim,2021-03-04,17:15:22,Contract related,Y,N,91.0,00:05:44,5.0,344.0,1,0,0.0,0.0,2021-03-01,1,17,0,Thursday,Afternoon (15+),435.0,0.26,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID3740,Dan,2021-03-06,16:35:02,Technical Support,Y,N,71.0,00:06:02,5.0,362.0,1,0,0.0,0.0,2021-03-01,1,16,1,Saturday,Afternoon (15+),433.0,0.2,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID3798,Becky,2021-03-07,16:58:05,Admin Support,Y,N,22.0,00:05:49,5.0,349.0,1,0,1.0,0.0,2021-03-01,1,16,1,Sunday,Afternoon (15+),371.0,0.06,0,0,Fast (≤30s),Normal,1,"Long & Satisfied
+(Complex Calls)",301-360s,0,0,1
+ID3818,Joe,2021-03-08,12:25:55,Streaming,Y,N,69.0,00:06:28,5.0,388.0,1,0,0.0,0.0,2021-03-08,1,12,0,Monday,Midday (12-14),457.0,0.18,0,0,Slow (61-90s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4012,Jim,2021-03-11,15:59:02,Streaming,Y,N,35.0,00:06:08,5.0,368.0,1,0,1.0,0.0,2021-03-08,1,15,0,Thursday,Afternoon (15+),403.0,0.1,0,0,Moderate (31-60s),Normal,1,"Long & Satisfied
+(Complex Calls)",>360s,0,0,1
+ID4104,Stewart,2021-03-13,15:36:00,Admin Support,Y,N,101.0,00:05:46,5.0,346.0,1,0,0.0,0.0,2021-03-08,1,15,1,Saturday,Afternoon (15+),447.0,0.29,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
+ID4349,Martha,2021-03-18,13:49:26,Streaming,Y,N,116.0,00:06:18,5.0,378.0,1,0,0.0,0.0,2021-03-15,1,13,0,Thursday,Midday (12-14),494.0,0.31,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",>360s,0,0,1
+ID4866,Jim,2021-03-28,13:04:48,Technical Support,Y,N,94.0,00:05:58,5.0,358.0,1,0,0.0,0.0,2021-03-22,1,13,1,Sunday,Midday (12-14),452.0,0.26,0,0,Critical (>90s),Normal,2,"High-Wait Resilient
+(Slow ASA, High CSAT)",301-360s,0,0,1
