@@ -14,7 +14,7 @@
 
 > **Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA)** bakış açısıyla **DMAIC** çerçevesinde hazırlanmış uçtan uca bir vaka çalışmasıdır. Bir yönetici sunumu gibi kurgulandı: **İş Sorusu → Grafiksel Kanıt → Net Bulgu → Somut Aksiyon.**
 
-> **📑 Yönetici Sunumu (14 Slayt):** [PDF Önizle (TR)](docs/Call_Center_DMAIC_TR.pdf) · [PowerPoint İndir (TR)](docs/Call_Center_DMAIC_TR.pptx) · [English Deck (PDF)](docs/Call_Center_DMAIC_EN.pdf) · [English Deck (PPTX)](docs/Call_Center_DMAIC_EN.pptx)
+> **📑 Yönetici Sunumu (16 Slayt):** [PDF Önizle (TR)](docs/Call_Center_DMAIC_TR.pdf) · [PowerPoint İndir (TR)](docs/Call_Center_DMAIC_TR.pptx) · [English Deck (PDF)](docs/Call_Center_DMAIC_EN.pdf) · [English Deck (PPTX)](docs/Call_Center_DMAIC_EN.pptx)
 
 ## 🎯 Yönetici Özeti
 
