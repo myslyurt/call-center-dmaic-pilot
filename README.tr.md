@@ -1,151 +1,185 @@
 <p align="right">
-  <strong>🌐 Dil:</strong> <a href="README.md">🇬🇧 English</a> | <strong>🇹🇷 Türkçe</strong>
+<strong>🌐 Dil:</strong> <a href="README.md">🇬🇧 English</a> | <strong>🇹🇷 Türkçe</strong>
 </p>
 
-# 📞 Çağrı Merkezi Operasyon, Kalite (QA) ve Temsilci Performans Optimizasyonu (DMAIC)
+📞 Çağrı Merkezi Operasyon, Kalite (QA) ve Temsilci Performans Optimizasyonu
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+">
-  <img src="https://img.shields.io/badge/%C3%87er%C3%A7eve-DMAIC-2f855a" alt="Çerçeve DMAIC">
-  <img src="https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E" alt="ML Scikit-Learn XGBoost">
-  <img src="https://img.shields.io/badge/Notebook-0%20Hata%20%7C%2015%20G%C3%B6rsel-2b6cb0" alt="Notebook 0 Hata 15 Görsel">
+<img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+">
+<img src="https://img.shields.io/badge/%C3%87er%C3%A7eve-DMAIC-2f855a" alt="Çerçeve DMAIC">
+<img src="https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F7931E" alt="ML Scikit-Learn XGBoost">
+<img src="https://img.shields.io/badge/Notebook-0%20Hata%20%7C%2015%20G%C3%B6rsel-2b6cb0" alt="Notebook 0 Hata 15 Görsel">
 </p>
 
-Bir **Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA) Lideri** bakış açısıyla hazırlanmış uçtan uca **DMAIC** (Define, Measure, Analyze, Improve, Control) veri bilimi ve operasyonel analitik portfolyo çalışmasıdır. Her adım **`Soru → Grafiksel Kanıt → Doğrulanmış Cevap → Operasyonel Aksiyon`** akışıyla kurgulandığı için hem teknik ekipler hem de teknik olmayan karar vericiler (İK, Operasyon Yöneticileri, QA Liderleri) hikayeyi zahmetsizce okuyabilir.
+Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA) bakış açısıyla DMAIC çerçevesinde hazırlanmış uçtan uca bir vaka çalışmasıdır. Bir yönetici sunumu gibi kurgulandı: her bölüm net bir iş sorusuyla başlar, grafiksel kanıtı gösterir ve İK ile operasyon yöneticilerinin hemen okuyabileceği sade bir aksiyonla biter.
 
----
+🎯 Yönetici Özeti
 
-## 🎯 Yönetici Özeti
-2021 Q1 dönemine ait **5.000 çağrı kaydı** (1 Ocak – 31 Mart 2021) üzerinden veri sağlığı denetimi, haftalık RAG alarm tablosu, WFM yoğunluk ısı haritaları, operasyonel hipotez testleri, sızıntısız makine öğrenmesi modelleri ve **K-Means QA önceliklendirme listeleri** oluşturulmuştur.
+2021 Q1 dönemine ait 5.000 çağrı kaydı (1 Ocak – 31 Mart 2021) üzerinden veri güvenilirliği incelenmiş, vardiya darboğazları çıkarılmış, yaygın operasyon varsayımları test edilmiş, yapay zeka hazırlığı dürüstçe ölçülmüş ve QA ekibine hazır dinleme listeleri teslim edilmiştir.
 
-| Temel Metrik | Durum | 2021 Q1 Doğrulanmış Sonuç |
-| :--- | :---: | :--- |
-| **Toplam / Cevaplanan / Kaçan** | Kesin | **5.000** toplam · **4.054** cevaplanan (**%81,08**) · **946** kaçan (**%18,92**) |
-| **ASA (Cevaplama Hızı)** | Kesin | Ortalama **67,52 sn** · Medyan **68,00 sn** · P90 **114,0 sn** · P95 **120,0 sn** |
-| **Sektör SLA Merdiveni (80/20)** | Türetilmiş | `≤20 sn`: **%9,2** · `≤30 sn`: **%18,5** · `≤60 sn`: **%44,3** · `≤90 sn`: **%69,6** |
-| **CSAT (1–5) & Net Denge** | Kesin | Ortalama **3,40** · Top-2 Box (`4–5`): **%49,9** · Low-CSAT (`1–2`): **%20,1** (**417** adet `1 puan`) |
-| **Çözüm Oranı (FCR Proxy)** | Proxy* | **%89,9** (`3.646 / 4.054`) — *`Customer Id` olmadığı için tekrar aramaları görmez* |
-| **Konuşma Süresi (AHT Proxy)** | Proxy* | Ortalama **224,92 sn** (`30–420 sn`) — *Hold (bekletme) ve ACW hariçtir* |
-| **Shrinkage / Occupancy** | Eksik* | *Uydurulmadı — WFM vardiya, mola, eğitim, devamsızlık ve temsilci durum logu gerektirir* |
+Temel Metrik
 
----
+Durum
 
-## 📂 Veri Seti Kaynağı ve Sentetik Doğası
-- **Kaynak:** Halka açık **PwC Switzerland Virtual Case Experience — Call Center Dataset** ([`01 Call-Center-Dataset.xlsx`](https://github.com/globalsmile/Call-Center-Analysis/blob/main/01%20Call-Center-Dataset.xlsx)) veri seti olup **1 Ocak – 31 Mart 2021** dönemine ait **5.000 çağrı kaydı ve 10 sütundan** oluşur (gerçek müşteri/kişisel veri içermez).
-- **Gerçek mi, sentetik mi?** Bekleme sürelerinin (`10–125 sn`, `Skew = 0.01`) ve konuşma sürelerinin (`30–420 sn`, `Skew = -0.02`) düzgün (uniform) dağılması ile `CSAT`–`Resolved` ilişkisinin anlamsız çıkması (`p = 0.8080`), bu setin **simüle/sentetik bir eğitim veri seti** olduğunu göstermektedir.
-- **Neden bu veri seti seçildi?** Gerçek kurumsal çağrı merkezi verileri KVKK/GDPR nedeniyle paylaşılamaz. Bu çalışmanın amacı sentetik veriden yapay korelasyonlar üretmek değil; **uçtan uca DMAIC metodolojisini, veriye şüpheci yaklaşımı, sızıntısız ML disiplinini ve Supervisor/QA karar alma becerisini** kanıtlamaktır.
+2021 Q1 Doğrulanmış Sonuç
 
----
+Toplam / Cevaplanan / Kaçan
 
-## 🧭 Neden-Sonuç Hikayesi: Soru → Grafiksel Kanıt → Aksiyon
+Kesin
 
-### 1. Veri sağlıklı mı ve 946 boş değer bir hata mı?
+5.000 toplam · 4.054 cevaplanan (%81,08) · 946 kaçan (%18,92)
 
-<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="68%" alt="reports/figures/01_distribution_and_outliers.png"></p>
+Cevaplama Hızı (ASA)
 
-- **Cevap:** **Hayır.** **946 boş değerin (%18,92)** tamamı **cevaplanmadan kapanan (`Answered = N`) çağrılardır**. Bekleme (`10–125 sn`, `Skew = 0.01`) ve konuşma süreleri (`30–420 sn`, `Skew = -0.02`) simüle/sentetik veri setine özgü düzgün dağılım gösterir.
-- **Aksiyon:** `fillna(0)` ile metrikler bozulmadı; boş değerler operasyonel gerçek olarak ayrı korundu (`df1` / `df_answered`).
+Kesin
 
-### 2. Genel tablo nedir ve metrikler birbirini etkiliyor mu?
+Ort. 67,52 sn · %10'u 114 sn+ bekliyor · %5'i 120 sn+ bekliyor
 
-<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="68%" alt="reports/figures/02_executive_kpi_overview.png"></p>
+Servis Seviyesi (80/20 Hedefi)
 
-<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="68%" alt="reports/figures/03_correlation_and_topic_heatmaps.png"></p>
+Türetilmiş
 
-- **Cevap:** Cevaplama **%81,1**, çözüm (FCR proxy) **%89,9**, ortalama CSAT **3,40** (**417** adet `1 puan`). Bağımsız tüm metrik çiftlerinde Spearman korelasyonu sıfıra yakın (`-0.03` ile `+0.01`). *(`-0.86` değeri `SLA_60s_Flag` doğrudan `Speed of answer`'dan türetildiği içindir.)*
-- **Aksiyon:** **Agent × Topic CSAT** matrisiyle konu bazlı akran mentörlüğü eşleştirmeleri çıkarıldı (`Streaming`: *Martha `3,59`* → *Joe `3,22`*; `Tech Support`: *Dan `3,60`*; `Contract`: *Diane `3,49`*).
+≤20 sn: %9,2 · ≤30 sn: %18,5 · ≤60 sn: %44,3 · ≤90 sn: %69,6
 
-### 3. Hangi hafta bozuldu ve en çok ne zaman çağrı kaçırıyoruz?
+Müşteri Memnuniyeti (CSAT)
 
-<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="68%" alt="reports/figures/04_weekly_kpi_trends.png"></p>
+Kesin
 
-<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="68%" alt="reports/figures/06_day_hour_abandonment_heatmap.png"></p>
+Ort. 3,40 / 5 · Memnun (4–5): %49,9 · Memnuniyetsiz (1–2): %20,1 (417 adet 1 puan)
 
-- **Cevap:** **`2021-02-15`** haftasında sert düşüş (**%85,85** çözüm, **3,27** CSAT); **`2021-01-25`** en yüksek hacimde (**434** çağrı) en düşük kaçan çağrı (**%15,90**). Gündüz zirveleri: **Pzt 14:00 (%28,6)**, **Perş 15:00 (%27,3)**, **Cum 15:00 (%27,1)**, **Paz 12:00 (%25,8)**. *(`18:00` `%50` kutuları sadece `n=2` çağrıdır.)*
-- **Aksiyon:** Eğitim ve toplantılar pik saatlerden çekilmeli, `18:00` küçük örneklemi karar dışı bırakılmalı ve `2021-02-15` haftası kök neden incelemesine alınmalı.
+Çözüm Oranı (FCR Proxy)
 
-### 4. Kuyruk 80/20 SLA standardında mı ve kaçan çağrıların gizli yükü nedir?
+Proxy*
 
-<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="68%" alt="reports/figures/12_sla_ladder_and_friction.png"></p>
+%89,9 (3.646 / 4.054) — Customer Id olmadığı için tekrar aramaları görmez
 
-<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="68%" alt="reports/figures/15_shift_and_wave_effect.png"></p>
+Konuşma Süresi (AHT Proxy)
 
-- **Cevap:** **Hayır.** `≤20 sn` SLA sadece **%9,2** (36 haftalık RAG hücresinin **35'i `RED`**); müşterilerin **%9,4'ü** konuştuğundan uzun bekliyor (`Admin Support %10,4`, `Payment %10,1`). Öğle kuşağı (`12–14`) en yüksek Low-CSAT'a (**%21,8**) sahip. **%25** tekrar arama varsayımıyla 946 kaçan çağrı **~236 gereksiz tekrar çağrı (~14,7 saat)**; **%40** ile **~378 çağrı (~23,6 saat)** yaratıyor.
-- **Aksiyon:** Öğle mola dengesi yenilenmeli; `Admin Support` ve `Payment related` self-servise/IVR'a yönlendirilmeli.
+Proxy*
 
-### 5. Türetilen özellikler CSAT'ı ayırıyor mu, +30 sn FCR'ı artırır mı ve CSAT FCR'a bağlı mı?
+Ort. 224,92 sn (30–420 sn) — Hold (bekletme) ve ACW hariçtir
 
-<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="68%" alt="reports/figures/08_feature_engineering_insights.png"></p>
+Shrinkage / Doluluk
 
-<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="68%" alt="reports/figures/10_talk_duration_vs_fcr.png"></p>
+Eksik*
 
-<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="68%" alt="reports/figures/11_fcr_vs_csat.png"></p>
+Uydurulmadı — WFM vardiya, mola, eğitim, izin ve temsilci durum logu gerekir
 
-- **Cevap:** **Hayır.** Bekleme grupları (`≤30 sn`: `3,43` vs `>90 sn`: `3,43`) ve `Wait-to-Talk` oranı (`~0,30`) belirgin fark yaratmıyor; test edilen **10 değişkenin 9'u `p > 0.05`**. Konuşma süresini `225 sn → 255 sn (+30 sn)` uzatmak çözümü sadece **`+0,05` puan (`p = 0.6647`)** oynatır ama **~33,8 saat ek mesai** yakar. `Resolved = Y` ve `N` arasında CSAT farkı yoktur (**`p = 0.8080`**).
-- **Aksiyon:** AHT hedefleri genel olarak gevşetilmemeli; canlıda `Customer Id` ile gerçek tekrar arama FCR'ı takip edilmeli ve `Streaming` (`%88,4`) bilgi bankası güncellenmeli.
+📂 Veri Seti Kaynağı ve Sentetik Doğası
 
-### 6. Temsilciler arası fark disiplin sorunu mu yoksa koçluk fırsatı mı?
+Kaynak: Halka açık PwC Switzerland Virtual Case Experience — Call Center Dataset (01 Call-Center-Dataset.xlsx) veri setidir; 5.000 çağrı ve 10 sütundan oluşur (gerçek müşteri verisi içermez).
 
-<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="68%" alt="reports/figures/05_agent_performance_quadrant.png"></p>
+Gerçek mi, sentetik mi? Bekleme (10–125 sn) ve konuşma sürelerinin (30–420 sn) düz dağılması ve çözülmemiş çağrılarda memnuniyetin düşmemesi, bu setin simüle/sentetik bir eğitim veri seti olduğunu göstermektedir.
 
-<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="68%" alt="reports/figures/14_agent_workload_and_csat_balance.png"></p>
+Neden bu veri seti? Gerçek kurumsal çağrı kayıtları KVKK/GDPR nedeniyle paylaşılamaz. Bu projenin amacı yapay desenler uydurmak değil, iyi bir Süpervizör/QA liderinin veriye nasıl şüpheci yaklaştığını, tuzaklardan nasıl kaçındığını ve nasıl doğru karar aldığını göstermektir.
 
-- **Cevap:** **Çok dar bant (`p = 0.85`).** Çözüm **%88,9–%90,6**, CSAT **3,33–3,47** ve çeyreklik iş yükü farkı yalnızca **4,0 saat** (`30,0–34,0 saat`).
-- **Aksiyon:** Ceza yerine hedefli koçluk uygulanmalı (*Joe* `+25,8 puan` Net Denge, *Martha* `+34,4 puan`, *Dan* `33,6` saatte `+31,5 puan`).
+🧭 Hikaye Akışı: Soru → Grafiksel Kanıt → Aksiyon
 
-### 7. ML ile düşük CSAT tahmin edilebilir mi ve QA ilk neyi dinlemeli?
+1. Ham veriye güvenebilir miyiz ve 946 boş satır bir hata mı?
 
-<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="68%" alt="reports/figures/07_ml_roc_comparison.png"></p>
+<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="68%" alt="Dağılım ve Aykırı Değerler"></p>
 
-<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="68%" alt="reports/figures/09_kmeans_call_archetypes.png"></p>
+Ne bulduk? O 946 boş satırın hiçbiri veri hatası değil—tamamı temsilciye ulaşmadan kapatan müşterilere ait. Bekleme ve konuşma süreleri ise simüle veriye özgü düz bir dağılımda ve aykırı değer içermiyor.
 
-<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="68%" alt="reports/figures/13_qa_red_flags.png"></p>
+Ne yapmalıyız? Boşlukları 0 ile doldurup bekleme süresini olduğundan iyi göstermek yerine, kaçan çağrıları ayrı bir kuyruk görünümünde takip etmeliyiz.
 
-| Model (Hedef: `Is_Low_CSAT`) | 5-Fold CV AUC (Ort ± Std) | Holdout Test AUC | Test Precision | Test Recall | Test F1 |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Decision Tree** | `0.50 ± 0.03` | `0.471` | `0.19` | `0.71` | `0.30` |
-| **Random Forest** | `0.50 ± 0.04` | `0.504` | `0.21` | `0.17` | `0.19` |
-| **Logistic Regression** | `0.49 ± 0.03` | `0.498` | `0.20` | `0.49` | `0.29` |
-| **XGBoost** | `0.48 ± 0.03` | `0.513` | `0.21` | `0.42` | `0.28` |
+2. Bugün neredeyiz ve hangi konularda akran mentörlüğü gerekiyor?
 
-- **Cevap:** 4 sınıflandırma modeli rastgele tahmin bandında (**`Test ROC-AUC: 0.471–0.513`**). Buna karşılık **K-Means (`k=4`, `Silhouette = 0.275`)**, **`754` Öncelikli QA Dinleme çağrısını (%18,6, ort. `1,45` CSAT)**; kural tabanlı tarama ise **`126` kırmızı bayraklı çağrıyı** (**`33`** Erken Kapatma + **`93`** Uzun Çözümsüz) ayrıştırdı.
-- **Aksiyon:** Mevcut loglarla AI alarmı **canlıya alınmamalı**; önce `Hold`, `ACW`, `Transfer`, `Customer Id`, `QA` ve `Duygu Analizi` toplanmalı. Bu sırada `qa_red_flag_audit_list.csv` listesi dinlenmeli.
+<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="68%" alt="Yönetici KPI Özeti"></p>
 
----
+<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="68%" alt="Korelasyon ve Konu Isı Haritaları"></p>
 
-## 🛡️ Control Fazı: Dengeli Karne (Balanced Scorecard) & Veri Yönetişimi
-- **Goodhart Yasası Önlemi:** Temsilcilere yalnızca AHT veya `Resolved = Y` üzerinden hedef verilmemeli (bu, **33 Erken Kapatma** gibi manipülasyon risklerini tetikler). Her zaman **Dengeli Karne** (`Gerçek FCR + CSAT + QA Rubriği + AHT`) kullanılmalıdır.
-- **Gerçek FCR Hedefi (`~%78`) vs. Proxy (`~%90`):** Gerçek FCR için **%78+** güçlü bir tabandır; ancak bu verideki **%89,9** `Resolved` oranı tekrar aramaları görmediği için şişkindir.
-- **Canlı Operasyon İçin Gerekli Ek Veriler:** `Customer Id` (tekrar arama), `Hold Time` & `ACW` (gerçek AHT), `Transfer Sayısı`, `WFM Shrinkage/Vardiya`, `QA Rubrik Puanı` ve `Konuşma Duygu Analizi (Sentiment)`.
+Ne bulduk? Çağrıların %81,1'i cevaplanıyor, %89,9'u çözüldü olarak işaretleniyor ve ortalama memnuniyet 3,40/5 (417 adet 1 puan). Temel sayılar birbirini güçlü şekilde etkilemiyor.
 
----
+Ne yapmalıyız? Temsilci × Konu matrisiyle destekleyici eşleştirmeler kurabiliriz—örneğin Streaming'de Martha (3,59) ile Joe (3,22), Teknik Destek'te Dan'ın (3,60) yaklaşımı ekiple paylaşılabilir.
 
-## 📁 Proje Klasör Yapısı & Çalıştırma
-```text
+3. Hangi hafta bozuldu ve en çok ne zaman çağrı kaçırıyoruz?
+
+<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="68%" alt="Haftalık KPI Trendleri"></p>
+
+<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="68%" alt="Gün Saat Kaçan Çağrı Isı Haritası"></p>
+
+Ne bulduk? 15 Şubat en zayıf tam hafta oldu (çözüm %85,85, CSAT 3,27); 25 Ocak ise en yoğun haftada (434 çağrı) en az çağrı kaçırılan (%15,90) dönemdi. Gerçek yoğunluk zirveleri Pzt 14:00 (%28,6), Perş 15:00 (%27,3), Cum 15:00 (%27,1) ve Paz 12:00 (%25,8). (18:00 saatindeki %50 koyu kutular yalnızca 2'şer çağrıdan oluştuğu için karar dışıdır.)
+
+Ne yapmalıyız? Toplantı ve eğitimleri pik saatlerden çekmeli, 15 Şubat haftasını ise sistem/vardiya kesintisi açısından incelemeliyiz.
+
+4. 80/20 hız standardına uyuyor muyuz ve kaçan çağrıların gizli yükü nedir?
+
+<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="68%" alt="SLA Merdiveni ve Sürtünme"></p>
+
+<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="68%" alt="Vardiya ve Dalga Etkisi"></p>
+
+Ne bulduk? Çağrıların sadece %9,2'si ilk 20 saniyede cevaplanıyor ve haftalık karne hücrelerinin 35/36'sı KIRMIZI—yani bu bireysel değil sistemik bir kapasite sorunu. Neredeyse 10 müşteriden 1'i (%9,4) konuştuğundan uzun bekliyor (Admin Support: %10,4, Payment: %10,1) ve Öğle (12–14) en yüksek memnuniyetsizlik oranına (%21,8) sahip. Kaçan 946 çağrının sadece %25'i bir kez daha arasa ~236 gereksiz ek çağrı (~14,7 saat) doğuyor.
+
+Ne yapmalıyız? Öğle molalarını kademeli planlamalı, basit Admin ve Ödeme taleplerini self-servis/IVR kanallarına kaydırmalıyız.
+
+5. +30 saniye ek süre çözümü artırır mı ve Resolved işareti memnuniyeti garantiler mi?
+
+<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="68%" alt="Feature Engineering Bulguları"></p>
+
+<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="68%" alt="Konuşma Süresi vs FCR"></p>
+
+<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="68%" alt="FCR vs CSAT"></p>
+
+Ne bulduk? İkisine de hayır. Konuşma süresini +30 sn uzatmak çözümü neredeyse hiç oynatmaz (%89,94 → %89,99, +0,05 puan) ama ~33,8 saat ekstra mesai yaratır. Bu simüle veri setinde Resolved işaretlenen çağrılarla çözülmeyenler arasında da memnuniyet farkı yoktur.
+
+Ne yapmalıyız? Konuşma süresi hedeflerini genel olarak gevşetmek yerine Streaming (%88,4 çözüm) bilgi bankasını iyileştirmeli ve canlıda Customer Id ile gerçek tekrar aramayı ölçmeliyiz. (Teknik not: +30 sn p = 0.6647; Resolved vs. CSAT p = 0.8080; 10 değişkenin 9'unda p > 0.05.)
+
+6. Temsilciler arası fark disiplin sorunu mu yoksa koçluk fırsatı mı?
+
+<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="68%" alt="Temsilci Performans Kadranı"></p>
+
+<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="68%" alt="İş Yükü ve CSAT Dengesi"></p>
+
+Ne bulduk? Ekip çok dengeli bir bantta: çözüm oranı %88,9–%90,6, CSAT 3,33–3,47 ve çeyrek boyunca toplam konuşma yükü farkı yalnızca 4,0 saat (Jim: 34,0 saat, Stewart: 30,0 saat). Kimseye adaletsiz yük binmiyor.
+
+Ne yapmalıyız? Uyarı/ceza dili yerine destekleyici koçluğa odaklanmalıyız—Martha (+34,4 puan Net Denge) ve yüksek yüke rağmen güçlü kalan Dan (33,6 saat, +31,5 puan) iyi örnek; Joe (+25,8 puan) ile birebir dinleme öncelik olmalı.
+
+7. Yapay zeka düşük puanı önceden bilebilir mi ve QA yarın sabah ilk neyi dinlemeli?
+
+<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="68%" alt="ML ROC Karşılaştırması"></p>
+
+<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="68%" alt="K-Means Çağrı Arketipleri"></p>
+
+<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="68%" alt="QA Kırmızı Bayraklar"></p>
+
+Ne keşfettik? Sadece temel çağrı kayıtlarıyla (bekleme süresi, saat, konu) bir müşterinin düşük puan verip vermeyeceğini önceden tahmin etmek mümkün değil—yapay zeka modelleri de bunu doğruladı. Ancak çağrıları benzer özelliklerine göre grupladığımızda, kalite (QA) ekibinin ilk dinlemesi gereken 754 öncelikli çağrı (ort. 1,45/5 puan) ve 126 kırmızı bayraklı çağrı (33 çok kısa kapatılan, 93 uzun ama çözülemeyen) net biçimde ayrıştı.
+
+Yarın sabah ne yapmalıyız? Eksik verilerle yapay zeka alarmı kurup bütçe harcamak yerine, önce çağrı merkezinde gerçek memnuniyet sinyallerini (bekletme süresi, aktarım sayısı, tekrar arama, QA puanı ve konuşma tonu) toplamalıyız. Bu sırada QA ekibi doğrudan hazırlanan öncelikli listeyi (qa_red_flag_audit_list.csv) dinlemeye başlayabilir.
+
+(Teknik özet: 4 sınıflandırma modeli rastgele tahmin bandında kaldı — Test ROC-AUC: 0.471–0.513; K-Means, k=4 triyaj segmentasyonu kullanıldı — Silhouette: 0.275.)
+
+🛡️ Control Fazı: Dengeli Karne & Veri Yönetişimi
+
+Ölçüt Manipülasyonunu Önle (Goodhart Yasası): Temsilcilere sadece hız veya "Resolved" işareti üzerinden prim vermeyin—bu, 33 erken kapatma gibi riskleri doğurur. Her zaman Dengeli Karne (Gerçek FCR + CSAT + QA Denetimi + AHT) kullanın.
+
+Gerçek FCR Hedefi (~%78): 7–14 günlük tekrar aramaları kapsayan gerçek FCR için %78+ güçlü bir hedeftir. Bu verideki %89,9 yalnızca Customer Id olmayan bir göstergedir.
+
+Canlı Operasyonda Eklenmesi Gerekenler: Customer Id, Hold Time, ACW, Transfer Sayısı, WFM Shrinkage, QA Rubrik Puanı ve Konuşma Duygu Analizi.
+
+📁 Proje Klasör Yapısı & Çalıştırma
+
 call-center-dmaic-pilot/
 ├── data/
-│   ├── raw/
-│   │   └── df.xlsx                              # Orijinal PwC Switzerland veri seti
+│   ├── raw/df.xlsx                              # Orijinal veri seti
 │   └── processed/
 │       ├── call_center_answered_fe.csv          # Temizlenmiş & özellik üretilmiş çağrılar
-│       ├── weekly_kpi_scorecard.csv             # Haftalık operasyonel KPI tablosu
+│       ├── weekly_kpi_scorecard.csv             # Haftalık KPI raporu
 │       ├── weekly_kpi_rag_control.csv           # Haftalık Kırmızı/Sarı/Yeşil alarm tablosu
 │       ├── agent_performance_summary.csv        # Temsilci KPI özeti
 │       ├── agent_workload_and_consistency.csv   # Konuşma saati, CSAT Std & Net Denge
-│       └── qa_red_flag_audit_list.csv           # 126 öncelikli QA dinleme çağrısı
+│       └── qa_red_flag_audit_list.csv           # 126 öncelikli QA çağrısı
 ├── notebooks/
-│   └── dmaic_pilot_main.ipynb      # 58 hücreli eksiksiz DMAIC notebook (0 hata)
-├── reports/figures/                             # 15 adet yüksek çözünürlüklü (300 DPI) grafik
+│   └── dmaic_pilot_main.ipynb                   # 58 hücreli DMAIC notebook (0 hata)
+├── reports/figures/                             # 15 yüksek çözünürlüklü (300 DPI) görsel
 ├── requirements.txt
-├── README.md                                    # İngilizce dokümantasyon
-└── README.tr.md                                 # Türkçe dokümantasyon
-```
+├── README.md
+└── README.tr.md
 
-```bash
+
 git clone <repo-adresiniz>
 cd call-center-dmaic-pilot
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook notebooks/dmaic_pilot_main.ipynb
-```
