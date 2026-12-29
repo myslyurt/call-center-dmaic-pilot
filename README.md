@@ -14,7 +14,7 @@
 
 > An end-to-end **Contact Center Supervisor & Quality Assurance (QA)** case study built with the **DMAIC** framework. Structured like an executive presentation: **Business Question → Visual Proof → Clear Finding → Immediate Action.**
 
-> **📑 Executive Presentation (16 Slides):** [View PDF (EN)](docs/Call_Center_DMAIC_EN.pdf) · [Download PowerPoint (EN)](docs/Call_Center_DMAIC_EN.pptx) · [Türkçe Sunum (PDF)](docs/Call_Center_DMAIC_TR.pdf) · [Türkçe Sunum (PPTX)](docs/Call_Center_DMAIC_TR.pptx)
+> **📑 Executive Presentation (16 Slides):** [View PDF (EN)](https://myslyurt.github.io/call-center-dmaic-pilot/docs/Call_Center_DMAIC_EN.pdf) · [Download PowerPoint (EN)](docs/Call_Center_DMAIC_EN.pptx) · [Türkçe Sunum (PDF)](https://myslyurt.github.io/call-center-dmaic-pilot/docs/Call_Center_DMAIC_TR.pdf) · [Türkçe Sunum (PPTX)](docs/Call_Center_DMAIC_TR.pptx)
 
 ## 🎯 Executive Summary
 
