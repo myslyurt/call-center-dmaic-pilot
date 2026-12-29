@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/Notebook-0%20Hata%20%7C%2015%20G%C3%B6rsel-2b6cb0" alt="Notebook 0 Hata 15 Görsel">
 </p>
 
-Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA) bakış açısıyla DMAIC çerçevesinde hazırlanmış uçtan uca bir vaka çalışmasıdır. Bir yönetici sunumu gibi kurgulandı: her bölüm net bir iş sorusuyla başlar, grafiksel kanıtı gösterir ve İK ile operasyon yöneticilerinin hemen okuyabileceği sade bir aksiyonla biter.
+Çağrı Merkezi Süpervizörü ve Kalite Güvence (QA) bakış açısıyla DMAIC çerçevesinde hazırlanmış uçtan uca bir vaka çalışmasıdır. Bir yönetici sunumu gibi kurgulandı: İş Sorusu → Grafiksel Kanıt → Net Bulgu → Somut Aksiyon.
 
 🎯 Yönetici Özeti
 
@@ -65,87 +65,87 @@ Eksik*
 
 Uydurulmadı — WFM vardiya, mola, eğitim, izin ve temsilci durum logu gerekir
 
-📂 Veri Seti Kaynağı ve Sentetik Doğası
+📂 Veri Seti Kaynağı ve Şeffaflık
 
-Kaynak: Halka açık PwC Switzerland Virtual Case Experience — Call Center Dataset (01 Call-Center-Dataset.xlsx) veri setidir; 5.000 çağrı ve 10 sütundan oluşur (gerçek müşteri verisi içermez).
+Kaynak: Halka açık PwC Switzerland Virtual Case Experience — Call Center Dataset (01 Call-Center-Dataset.xlsx) — 5.000 çağrı, 10 sütun, gerçek müşteri verisi içermez.
 
 Gerçek mi, sentetik mi? Bekleme (10–125 sn) ve konuşma sürelerinin (30–420 sn) düz dağılması ve çözülmemiş çağrılarda memnuniyetin düşmemesi, bu setin simüle/sentetik bir eğitim veri seti olduğunu göstermektedir.
 
-Neden bu veri seti? Gerçek kurumsal çağrı kayıtları KVKK/GDPR nedeniyle paylaşılamaz. Bu projenin amacı yapay desenler uydurmak değil, iyi bir Süpervizör/QA liderinin veriye nasıl şüpheci yaklaştığını, tuzaklardan nasıl kaçındığını ve nasıl doğru karar aldığını göstermektir.
+Neden bu veri seti? Gerçek kurumsal çağrı kayıtları KVKK/GDPR nedeniyle paylaşılamaz. Amaç yapay desenler uydurmak değil, iyi bir Süpervizör/QA liderinin veriye nasıl şüpheci yaklaştığını, tuzaklardan nasıl kaçındığını ve nasıl doğru karar aldığını göstermektir.
 
-🧭 Hikaye Akışı: Soru → Grafiksel Kanıt → Aksiyon
+🧭 Yönetici Hikayesi: Soru → Grafiksel Kanıt → Aksiyon
 
-1. Ham veriye güvenebilir miyiz ve 946 boş satır bir hata mı?
+🔍 1. Ham veriye güvenebilir miyiz ve 946 boş satır bir hata mı?
 
-<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="68%" alt="Dağılım ve Aykırı Değerler"></p>
+<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="70%" alt="Dağılım ve Aykırı Değerler"></p>
 
-Ne bulduk? O 946 boş satırın hiçbiri veri hatası değil—tamamı temsilciye ulaşmadan kapatan müşterilere ait. Bekleme ve konuşma süreleri ise simüle veriye özgü düz bir dağılımda ve aykırı değer içermiyor.
+💡 Bulgu: Hayır. O 946 boş satırın (%18,92) tamamı temsilciye ulaşmadan kapatan müşterilere ait (Answered = N). Bekleme ve konuşma süreleri ise simüle veriye özgü düz bir dağılımda ve aykırı değer içermiyor.
 
-Ne yapmalıyız? Boşlukları 0 ile doldurup bekleme süresini olduğundan iyi göstermek yerine, kaçan çağrıları ayrı bir kuyruk görünümünde takip etmeliyiz.
+✅ Aksiyon: Boşlukları 0 ile doldurup bekleme süresini olduğundan iyi göstermek yerine, kaçan çağrıları ayrı bir kuyruk görünümünde takip etmeliyiz.
 
-2. Bugün neredeyiz ve hangi konularda akran mentörlüğü gerekiyor?
+📊 2. Bugün neredeyiz ve hangi konularda akran mentörlüğü gerekiyor?
 
-<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="68%" alt="Yönetici KPI Özeti"></p>
+<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="70%" alt="Yönetici KPI Özeti"></p>
 
-<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="68%" alt="Korelasyon ve Konu Isı Haritaları"></p>
+<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="70%" alt="Korelasyon ve Konu Isı Haritaları"></p>
 
-Ne bulduk? Çağrıların %81,1'i cevaplanıyor, %89,9'u çözüldü olarak işaretleniyor ve ortalama memnuniyet 3,40/5 (417 adet 1 puan). Temel sayılar birbirini güçlü şekilde etkilemiyor.
+💡 Bulgu: Çağrıların %81,1'i cevaplanıyor, %89,9'u çözüldü olarak işaretleniyor ve ortalama memnuniyet 3,40 / 5 (417 adet 1 puan). Temel sayılar birbirini güçlü şekilde etkilemiyor.
 
-Ne yapmalıyız? Temsilci × Konu matrisiyle destekleyici eşleştirmeler kurabiliriz—örneğin Streaming'de Martha (3,59) ile Joe (3,22), Teknik Destek'te Dan'ın (3,60) yaklaşımı ekiple paylaşılabilir.
+✅ Aksiyon: Temsilci × Konu matrisiyle destekleyici eşleştirmeler kurabiliriz—Streaming'de Martha (3,59) ile Joe (3,22), Teknik Destek'te Dan'ın (3,60) yaklaşımı ekiple paylaşılabilir.
 
-3. Hangi hafta bozuldu ve en çok ne zaman çağrı kaçırıyoruz?
+📅 3. Hangi hafta bozuldu ve en çok ne zaman çağrı kaçırıyoruz?
 
-<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="68%" alt="Haftalık KPI Trendleri"></p>
+<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="70%" alt="Haftalık KPI Trendleri"></p>
 
-<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="68%" alt="Gün Saat Kaçan Çağrı Isı Haritası"></p>
+<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="70%" alt="Gün Saat Kaçan Çağrı Isı Haritası"></p>
 
-Ne bulduk? 15 Şubat en zayıf tam hafta oldu (çözüm %85,85, CSAT 3,27); 25 Ocak ise en yoğun haftada (434 çağrı) en az çağrı kaçırılan (%15,90) dönemdi. Gerçek yoğunluk zirveleri Pzt 14:00 (%28,6), Perş 15:00 (%27,3), Cum 15:00 (%27,1) ve Paz 12:00 (%25,8). (18:00 saatindeki %50 koyu kutular yalnızca 2'şer çağrıdan oluştuğu için karar dışıdır.)
+💡 Bulgu: 15 Şubat en zayıf tam hafta oldu (çözüm %85,85, CSAT 3,27); 25 Ocak ise en yoğun haftada (434 çağrı) en az çağrı kaçırılan (%15,90) dönemdi. Gerçek yoğunluk zirveleri Pzt 14:00 (%28,6), Perş 15:00 (%27,3), Cum 15:00 (%27,1) ve Paz 12:00 (%25,8). (18:00 saatindeki %50 koyu kutular yalnızca 2'şer çağrıdan oluştuğu için karar dışıdır.)
 
-Ne yapmalıyız? Toplantı ve eğitimleri pik saatlerden çekmeli, 15 Şubat haftasını ise sistem/vardiya kesintisi açısından incelemeliyiz.
+✅ Aksiyon: Toplantı ve eğitimleri pik saatlerden çekmeli, 15 Şubat haftasını ise sistem/vardiya kesintisi açısından incelemeliyiz.
 
-4. 80/20 hız standardına uyuyor muyuz ve kaçan çağrıların gizli yükü nedir?
+⏱️ 4. 80/20 hız standardına uyuyor muyuz ve kaçan çağrıların gizli yükü nedir?
 
-<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="68%" alt="SLA Merdiveni ve Sürtünme"></p>
+<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="70%" alt="SLA Merdiveni ve Sürtünme"></p>
 
-<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="68%" alt="Vardiya ve Dalga Etkisi"></p>
+<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="70%" alt="Vardiya ve Dalga Etkisi"></p>
 
-Ne bulduk? Çağrıların sadece %9,2'si ilk 20 saniyede cevaplanıyor ve haftalık karne hücrelerinin 35/36'sı KIRMIZI—yani bu bireysel değil sistemik bir kapasite sorunu. Neredeyse 10 müşteriden 1'i (%9,4) konuştuğundan uzun bekliyor (Admin Support: %10,4, Payment: %10,1) ve Öğle (12–14) en yüksek memnuniyetsizlik oranına (%21,8) sahip. Kaçan 946 çağrının sadece %25'i bir kez daha arasa ~236 gereksiz ek çağrı (~14,7 saat) doğuyor.
+💡 Bulgu: Çağrıların sadece %9,2'si ilk 20 saniyede cevaplanıyor ve haftalık karne hücrelerinin 35/36'sı KIRMIZI—yani bu bireysel değil sistemik bir kapasite sorunu. Neredeyse 10 müşteriden 1'i (%9,4) konuştuğundan uzun bekliyor (Admin Support: %10,4, Payment: %10,1) ve Öğle (12–14) en yüksek memnuniyetsizlik oranına (%21,8) sahip. Kaçan 946 çağrının sadece %25'i bir kez daha arasa ~236 gereksiz ek çağrı (~14,7 saat) doğuyor.
 
-Ne yapmalıyız? Öğle molalarını kademeli planlamalı, basit Admin ve Ödeme taleplerini self-servis/IVR kanallarına kaydırmalıyız.
+✅ Aksiyon: Öğle molalarını kademeli planlamalı, basit Admin ve Ödeme taleplerini self-servis / IVR kanallarına kaydırmalıyız.
 
-5. +30 saniye ek süre çözümü artırır mı ve Resolved işareti memnuniyeti garantiler mi?
+🧪 5. +30 saniye ek süre çözümü artırır mı ve Resolved işareti memnuniyeti garantiler mi?
 
-<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="68%" alt="Feature Engineering Bulguları"></p>
+<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="70%" alt="Feature Engineering Bulguları"></p>
 
-<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="68%" alt="Konuşma Süresi vs FCR"></p>
+<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="70%" alt="Konuşma Süresi vs FCR"></p>
 
-<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="68%" alt="FCR vs CSAT"></p>
+<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="70%" alt="FCR vs CSAT"></p>
 
-Ne bulduk? İkisine de hayır. Konuşma süresini +30 sn uzatmak çözümü neredeyse hiç oynatmaz (%89,94 → %89,99, +0,05 puan) ama ~33,8 saat ekstra mesai yaratır. Bu simüle veri setinde Resolved işaretlenen çağrılarla çözülmeyenler arasında da memnuniyet farkı yoktur.
+💡 Bulgu: İkisine de hayır. Konuşma süresini +30 sn uzatmak çözümü neredeyse hiç oynatmaz (%89,94 → %89,99, +0,05 puan) ama ~33,8 saat ekstra mesai yaratır. Bu simüle veri setinde Resolved işaretlenen çağrılarla çözülmeyenler arasında da memnuniyet farkı yoktur.
 
-Ne yapmalıyız? Konuşma süresi hedeflerini genel olarak gevşetmek yerine Streaming (%88,4 çözüm) bilgi bankasını iyileştirmeli ve canlıda Customer Id ile gerçek tekrar aramayı ölçmeliyiz. (Teknik not: +30 sn p = 0.6647; Resolved vs. CSAT p = 0.8080; 10 değişkenin 9'unda p > 0.05.)
+✅ Aksiyon: Konuşma süresi hedeflerini genel olarak gevşetmek yerine Streaming (%88,4 çözüm) bilgi bankasını iyileştirmeli ve canlıda Customer Id ile gerçek tekrar aramayı ölçmeliyiz. (Teknik not: +30 sn p = 0.6647; Resolved vs. CSAT p = 0.8080; 10 değişkenin 9'unda p > 0.05.)
 
-6. Temsilciler arası fark disiplin sorunu mu yoksa koçluk fırsatı mı?
+👥 6. Temsilciler arası fark disiplin sorunu mu yoksa koçluk fırsatı mı?
 
-<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="68%" alt="Temsilci Performans Kadranı"></p>
+<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="70%" alt="Temsilci Performans Kadranı"></p>
 
-<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="68%" alt="İş Yükü ve CSAT Dengesi"></p>
+<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="70%" alt="İş Yükü ve CSAT Dengesi"></p>
 
-Ne bulduk? Ekip çok dengeli bir bantta: çözüm oranı %88,9–%90,6, CSAT 3,33–3,47 ve çeyrek boyunca toplam konuşma yükü farkı yalnızca 4,0 saat (Jim: 34,0 saat, Stewart: 30,0 saat). Kimseye adaletsiz yük binmiyor.
+💡 Bulgu: Ekip çok dengeli bir bantta: çözüm oranı %88,9–%90,6, CSAT 3,33–3,47 ve çeyrek boyunca toplam konuşma yükü farkı yalnızca 4,0 saat (Jim: 34,0 saat, Stewart: 30,0 saat). Kimseye adaletsiz yük binmiyor.
 
-Ne yapmalıyız? Uyarı/ceza dili yerine destekleyici koçluğa odaklanmalıyız—Martha (+34,4 puan Net Denge) ve yüksek yüke rağmen güçlü kalan Dan (33,6 saat, +31,5 puan) iyi örnek; Joe (+25,8 puan) ile birebir dinleme öncelik olmalı.
+✅ Aksiyon: Uyarı/ceza dili yerine destekleyici koçluğa odaklanmalıyız—Martha (+34,4 puan Net Denge) ve yüksek yüke rağmen güçlü kalan Dan (33,6 saat, +31,5 puan) iyi örnek; Joe (+25,8 puan) ile birebir dinleme öncelik olmalı.
 
-7. Yapay zeka düşük puanı önceden bilebilir mi ve QA yarın sabah ilk neyi dinlemeli?
+🤖 7. Yapay zeka düşük puanı önceden bilebilir mi ve QA yarın sabah ilk neyi dinlemeli?
 
-<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="68%" alt="ML ROC Karşılaştırması"></p>
+<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="70%" alt="ML ROC Karşılaştırması"></p>
 
-<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="68%" alt="K-Means Çağrı Arketipleri"></p>
+<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="70%" alt="K-Means Çağrı Arketipleri"></p>
 
-<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="68%" alt="QA Kırmızı Bayraklar"></p>
+<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="70%" alt="QA Kırmızı Bayraklar"></p>
 
-Ne keşfettik? Sadece temel çağrı kayıtlarıyla (bekleme süresi, saat, konu) bir müşterinin düşük puan verip vermeyeceğini önceden tahmin etmek mümkün değil—yapay zeka modelleri de bunu doğruladı. Ancak çağrıları benzer özelliklerine göre grupladığımızda, kalite (QA) ekibinin ilk dinlemesi gereken 754 öncelikli çağrı (ort. 1,45/5 puan) ve 126 kırmızı bayraklı çağrı (33 çok kısa kapatılan, 93 uzun ama çözülemeyen) net biçimde ayrıştı.
+💡 Bulgu: Sadece temel çağrı kayıtlarıyla (bekleme süresi, saat, konu) düşük puanı önceden tahmin etmek mümkün değil—yapay zeka modelleri de bunu doğruladı. Ancak çağrıları davranışlarına göre grupladığımızda QA ekibinin ilk dinlemesi gereken 754 öncelikli çağrı (ort. 1,45/5 puan) ve 126 kırmızı bayraklı çağrı (33 çok kısa kapatılan, 93 uzun ama çözülemeyen) net biçimde ayrıştı.
 
-Yarın sabah ne yapmalıyız? Eksik verilerle yapay zeka alarmı kurup bütçe harcamak yerine, önce çağrı merkezinde gerçek memnuniyet sinyallerini (bekletme süresi, aktarım sayısı, tekrar arama, QA puanı ve konuşma tonu) toplamalıyız. Bu sırada QA ekibi doğrudan hazırlanan öncelikli listeyi (qa_red_flag_audit_list.csv) dinlemeye başlayabilir.
+✅ Aksiyon: Eksik verilerle yapay zeka alarmı kurup bütçe harcamak yerine, önce gerçek memnuniyet sinyallerini (bekletme süresi, aktarım sayısı, tekrar arama, QA puanı ve konuşma tonu) toplamalıyız. Bu sırada QA ekibi doğrudan qa_red_flag_audit_list.csv listesini dinlemeye başlayabilir.
 
 (Teknik özet: 4 sınıflandırma modeli rastgele tahmin bandında kaldı — Test ROC-AUC: 0.471–0.513; K-Means, k=4 triyaj segmentasyonu kullanıldı — Silhouette: 0.275.)
 

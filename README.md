@@ -11,11 +11,11 @@
 <img src="https://img.shields.io/badge/Notebook-0%20Errors%20%7C%2015%20Visuals-2b6cb0" alt="Notebook 0 Errors 15 Visuals">
 </p>
 
-An end-to-end Contact Center Supervisor & Quality Assurance (QA) case study built with the DMAIC framework. Designed like an executive presentation: every section starts with a clear business question, shows the visual proof, and ends with a plain-language decision for Operations and HR.
+An end-to-end Contact Center Supervisor & Quality Assurance (QA) case study built with the DMAIC framework. Structured like an executive presentation: Business Question → Visual Proof → Clear Finding → Immediate Action.
 
 🎯 Executive Summary
 
-Across 5,000 Q1 2021 calls (Jan 1 – Mar 31, 2021), this study audits data reliability, highlights staffing bottlenecks, tests common operational beliefs, evaluates AI readiness honestly, and delivers ready-to-use QA audit lists.
+Across 5,000 Q1 2021 calls (Jan 1 – Mar 31, 2021), this project audits data reliability, uncovers staffing bottlenecks, tests common call-center assumptions, evaluates AI readiness honestly, and delivers ready-to-use QA audit lists.
 
 Key Metric
 
@@ -65,93 +65,93 @@ Unavailable*
 
 Not invented — requires WFM roster, breaks, training, leave & agent-state logs
 
-📂 Dataset Source & Synthetic Nature
+📂 Dataset Source & Transparency
 
-Source: Public PwC Switzerland Virtual Case Experience — Call Center Dataset (01 Call-Center-Dataset.xlsx), containing 5,000 calls and 10 columns with zero real customer PII.
+Source: Public PwC Switzerland Virtual Case Experience — Call Center Dataset (01 Call-Center-Dataset.xlsx) — 5,000 calls, 10 columns, zero real customer PII.
 
-Real or Synthetic? Wait times (10–125s) and talk durations (30–420s) are almost completely flat/uniform, and satisfaction scores do not drop on unresolved calls—strong hallmarks of a simulated training dataset.
+Real or Synthetic? Wait times (10–125s) and talk durations (30–420s) are nearly flat/uniform, and satisfaction scores do not drop on unresolved calls—hallmarks of a simulated training dataset.
 
-Why this project matters: Real CRM logs cannot be shared publicly (KVKK/GDPR). The goal here is not to force artificial patterns, but to show how a disciplined Supervisor/QA leader questions data, avoids traps, and drives practical decisions.
+Why this project matters: Real CRM logs cannot be shared publicly (KVKK/GDPR). The goal is to demonstrate how a disciplined Supervisor/QA leader questions data, avoids analytical traps, and drives practical decisions.
 
-🧭 Storyline: Question → Visual Proof → Action
+🧭 Executive Story: Question → Proof → Action
 
-1. Can we trust the raw data, and are the 946 blank rows errors?
+🔍 1. Can we trust the raw data, and are the 946 blank rows errors?
 
-<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="68%" alt="Distribution and Outliers"></p>
+<p align="center"><img src="reports/figures/01_distribution_and_outliers.png" width="70%" alt="Distribution and Outliers"></p>
 
-What did we find? None of those 946 blank rows are mistakes—every single one is a caller who hung up before reaching an agent. Wait and talk times also follow a flat simulated pattern with zero extreme outliers.
+💡 Finding: No. Every single one of those 946 blank rows (18.92%) is a caller who hung up before reaching an agent (Answered = N). Wait and talk times also follow a flat simulated pattern with zero extreme outliers.
 
-What should we do? Keep abandoned calls in a separate queue view rather than filling blanks with 0, which would falsely make wait times look much faster than reality.
+✅ Action: Keep abandoned calls in a separate queue view instead of filling blanks with 0, which would falsely make wait times look much faster than reality.
 
-2. Where do we stand today, and which topics need mentoring?
+📊 2. Where do we stand today, and which topics need peer mentoring?
 
-<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="68%" alt="Executive KPI Overview"></p>
+<p align="center"><img src="reports/figures/02_executive_kpi_overview.png" width="70%" alt="Executive KPI Overview"></p>
 
-<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="68%" alt="Correlation and Topic Heatmaps"></p>
+<p align="center"><img src="reports/figures/03_correlation_and_topic_heatmaps.png" width="70%" alt="Correlation and Topic Heatmaps"></p>
 
-What did we find? 81.1% of calls are answered, 89.9% are marked resolved, and average satisfaction is 3.40/5 (including 417 one-star calls). Across the team, simple call numbers barely move together.
+💡 Finding: 81.1% of calls are answered, 89.9% are marked resolved, and average satisfaction is 3.40 / 5 (including 417 one-star calls). Across the team, simple call numbers barely move together.
 
-What should we do? Use the Agent × Topic heatmap for friendly peer mentoring—for example, pair Martha (3.59) with Joe (3.22) on Streaming, and share Dan's (3.60) Technical Support approach.
+✅ Action: Use the Agent × Topic heatmap for supportive peer mentoring—pair Martha (3.59) with Joe (3.22) on Streaming, and share Dan's (3.60) Technical Support approach.
 
-3. Which week slipped, and when are we losing the most callers?
+📅 3. Which week slipped, and when are we losing the most callers?
 
-<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="68%" alt="Weekly KPI Trends"></p>
+<p align="center"><img src="reports/figures/04_weekly_kpi_trends.png" width="70%" alt="Weekly KPI Trends"></p>
 
-<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="68%" alt="Day Hour Abandonment Heatmap"></p>
+<p align="center"><img src="reports/figures/06_day_hour_abandonment_heatmap.png" width="70%" alt="Day Hour Abandonment Heatmap"></p>
 
-What did we find? Feb 15 was the weakest full week (resolution dropped to 85.85%, CSAT to 3.27), whereas Jan 25 handled the highest volume (434 calls) with the lowest abandonment (15.90%). Real daytime bottlenecks hit Mon 14:00 (28.6%), Thu 15:00 (27.3%), Fri 15:00 (27.1%), and Sun 12:00 (25.8%). (The dark-red 50% cells at 18:00 come from only 2 calls each and are excluded.)
+💡 Finding: Feb 15 was the weakest full week (resolution dipped to 85.85%, CSAT to 3.27), whereas Jan 25 handled the highest volume (434 calls) with the lowest abandonment (15.90%). Real daytime bottlenecks hit Mon 14:00 (28.6%), Thu 15:00 (27.3%), Fri 15:00 (27.1%), and Sun 12:00 (25.8%). (The dark-red 50% cells at 18:00 represent only 2 calls each and are excluded.)
 
-What should we do? Protect peak daytime slots from meetings and offline training, and review the Feb 15 week for system or schedule disruptions.
+✅ Action: Protect peak daytime slots from meetings and offline training, and investigate the Feb 15 week for system or schedule disruptions.
 
-4. Are we meeting the 80/20 speed standard, and what is the hidden cost of lost calls?
+⏱️ 4. Are we meeting the 80/20 speed standard, and what is the hidden cost of lost calls?
 
-<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="68%" alt="SLA Ladder and Friction"></p>
+<p align="center"><img src="reports/figures/12_sla_ladder_and_friction.png" width="70%" alt="SLA Ladder and Friction"></p>
 
-<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="68%" alt="Shift and Wave Effect"></p>
+<p align="center"><img src="reports/figures/15_shift_and_wave_effect.png" width="70%" alt="Shift and Wave Effect"></p>
 
-What did we find? Only 9.2% of calls are answered within 20 seconds, leaving 35 of 36 weekly scorecard cells in RED—a systemic capacity issue rather than an agent issue. Nearly 1 in 10 callers (9.4%) waits longer than they talk (Admin Support: 10.4%, Payment: 10.1%), and Midday (12–14) has the highest unhappy-caller share (21.8%). If just 25% of the 946 abandoned callers retry once, that creates ~236 avoidable extra calls (~14.7 talk hours).
+💡 Finding: Only 9.2% of calls are answered within 20 seconds, leaving 35 of 36 weekly scorecard cells in RED—a systemic capacity issue, not an agent issue. Nearly 1 in 10 callers (9.4%) waits longer than they talk (Admin Support: 10.4%, Payment: 10.1%), and Midday (12–14) has the highest unhappy-caller share (21.8%). If just 25% of the 946 abandoned callers retry once, that creates ~236 extra repeat calls (~14.7 talk hours).
 
-What should we do? Stagger midday breaks and shift simple Admin and Payment requests toward self-service/IVR so queues move faster.
+✅ Action: Stagger midday breaks and shift simple Admin and Payment requests toward self-service / IVR so queues move faster.
 
-5. Does giving agents +30 extra seconds improve resolution, and does Resolved guarantee high CSAT?
+🧪 5. Does +30 extra seconds improve resolution, and does Resolved guarantee high CSAT?
 
-<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="68%" alt="Feature Engineering Insights"></p>
+<p align="center"><img src="reports/figures/08_feature_engineering_insights.png" width="70%" alt="Feature Engineering Insights"></p>
 
-<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="68%" alt="Talk Duration vs FCR"></p>
+<p align="center"><img src="reports/figures/10_talk_duration_vs_fcr.png" width="70%" alt="Talk Duration vs FCR"></p>
 
-<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="68%" alt="FCR vs CSAT"></p>
+<p align="center"><img src="reports/figures/11_fcr_vs_csat.png" width="70%" alt="FCR vs CSAT"></p>
 
-What did we find? No to both. Giving agents +30 more seconds barely moves resolution (89.94% → 89.99%, +0.05 pts) while costing ~33.8 extra agent hours. In this simulated dataset, calls marked Resolved also have virtually the same satisfaction mix as unresolved calls.
+💡 Finding: No to both. Giving agents +30 more seconds barely moves resolution (89.94% → 89.99%, +0.05 pts) while costing ~33.8 extra agent hours. In this simulated dataset, calls marked Resolved also share virtually the same satisfaction mix as unresolved calls.
 
-What should we do? Do not loosen talk-time targets blindly—invest in clearer guides for Streaming (88.4% resolved) and add Customer Id repeat-call tracking in live systems. (Technical note: Talk +30s p = 0.6647; Resolved vs. CSAT p = 0.8080; 9 of 10 features tested p > 0.05.)
+✅ Action: Do not loosen talk-time targets blindly—invest in clearer guides for Streaming (88.4% resolved) and add Customer Id repeat-call tracking in live systems. (Technical note: Talk +30s p = 0.6647; Resolved vs. CSAT p = 0.8080; 9 of 10 features tested p > 0.05.)
 
-6. Is team performance a discipline problem or a coaching opportunity?
+👥 6. Is team performance a discipline problem or a coaching opportunity?
 
-<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="68%" alt="Agent Performance Quadrant"></p>
+<p align="center"><img src="reports/figures/05_agent_performance_quadrant.png" width="70%" alt="Agent Performance Quadrant"></p>
 
-<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="68%" alt="Agent Workload and CSAT Balance"></p>
+<p align="center"><img src="reports/figures/14_agent_workload_and_csat_balance.png" width="70%" alt="Agent Workload and CSAT Balance"></p>
 
-What did we find? Everyone performs within a very tight band: resolution is 88.9%–90.6%, CSAT is 3.33–3.47, and quarterly talk workload differs by only 4.0 hours (Jim: 34.0 hrs vs. Stewart: 30.0 hrs). No agent is being unfairly overloaded.
+💡 Finding: Everyone performs within a very tight band: resolution sits at 88.9%–90.6%, CSAT at 3.33–3.47, and quarterly talk load spans only 4.0 hours (Jim: 34.0 hrs vs. Stewart: 30.0 hrs). No agent is unfairly overloaded.
 
-What should we do? Skip disciplinary warnings and focus on supportive coaching—highlight Martha (+34.4 pts Net Balance) and Dan (+31.5 pts while carrying 33.6 hrs), and hold side-by-side listening with Joe (+25.8 pts).
+✅ Action: Skip disciplinary warnings and focus on supportive coaching—highlight Martha (+34.4 pts Net Balance) and Dan (+31.5 pts while carrying 33.6 hrs), and hold side-by-side listening with Joe (+25.8 pts).
 
-7. Can AI predict unhappy calls ahead of time, and what should QA listen to tomorrow morning?
+🤖 7. Can AI predict unhappy calls ahead of time, and what should QA audit tomorrow?
 
-<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="68%" alt="ML ROC Comparison"></p>
+<p align="center"><img src="reports/figures/07_ml_roc_comparison.png" width="70%" alt="ML ROC Comparison"></p>
 
-<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="68%" alt="K-Means Call Archetypes"></p>
+<p align="center"><img src="reports/figures/09_kmeans_call_archetypes.png" width="70%" alt="K-Means Call Archetypes"></p>
 
-<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="68%" alt="QA Red Flags"></p>
+<p align="center"><img src="reports/figures/13_qa_red_flags.png" width="70%" alt="QA Red Flags"></p>
 
-What did we discover? Basic call logs (wait time, hour, topic) alone cannot predict whether a customer will leave a low rating—and our AI models honestly confirmed that. However, grouping calls by behavior immediately isolated 754 Priority QA Audit calls (avg 1.45/5 CSAT) and 126 rule-based red flags (33 rushed closures, 93 long unresolved calls).
+💡 Finding: Basic call logs (wait time, hour, topic) alone cannot predict low ratings—and our AI models honestly confirmed that. However, behavioral grouping immediately isolated 754 Priority QA Audit calls (avg 1.45/5 CSAT) and 126 rule-based red flags (33 rushed closures, 93 long unresolved calls).
 
-What should we do tomorrow morning? Instead of wasting budget deploying an unreliable AI alert on basic logs, Operations should first collect the real satisfaction drivers (hold time, transfers, repeat callers, QA scores, and call tone). Meanwhile, QA can begin auditing the ready-to-use qa_red_flag_audit_list.csv list right away.
+✅ Action: Hold off on deploying an unreliable AI alert on basic logs—collect real satisfaction drivers (hold time, transfers, repeat callers, QA scores, call tone) first. Meanwhile, QA can immediately audit the ready-to-use qa_red_flag_audit_list.csv list.
 
 (Technical note: All 4 leak-free 5-Fold CV classifiers stayed near random chance — Test ROC-AUC: 0.471–0.513; post-call triage used K-Means, k=4 — Silhouette: 0.275.)
 
 🛡️ Control Phase: Balanced Scorecard & Data Governance
 
-Avoid Gaming Metrics (Goodhart's Law): Never bonus agents on speed or a "Resolved" checkbox alone—that creates rushed closures (33 flagged calls). Always use a Balanced Scorecard (True FCR + CSAT + QA Audit + AHT).
+Avoid Gaming Metrics (Goodhart's Law): Never bonus agents on speed or a "Resolved" checkbox alone—that drives rushed closures (33 flagged calls). Always manage with a Balanced Scorecard (True FCR + CSAT + QA Audit + AHT).
 
 Setting Realistic FCR Goals: A ~78%+ minimum target makes sense for true FCR (tracking repeat callers over 7–14 days). Here, 89.9% is only a self-reported proxy without Customer Id.
 
